@@ -1,0 +1,12 @@
+game:
+  half-seconds: 180
+  stall-seconds: 25
+  # Ujian seorang dua: turunkan kepada 1. Perlawanan sebenar: 3.
+  min-team-size: 3
+  tag-distance: 0.8
+  punch-reach: 1.8
+  dash-cooldown-seconds: 10
+  lunge-cooldown-seconds: 12
+  # Garisan untuk Penjaga 2, 3, 4 (Penjaga 1 = Kepala di Garisan 1 + tengah)
+  guard-lines: [2, 3, 4]
+# Bahagian "arena" diisi automatik oleh /galah buildmap
